@@ -1,1 +1,0 @@
-# Pempek-Karinga-adifiz
